@@ -21,7 +21,7 @@ import { API_ENDPOINTS } from "@food/api/config"
 const DEFAULT_HELP_CONTENT = {
   title: "Azanto Support Center",
   description: "We are here to help you. Browse FAQs by topic or search for answers.",
-  contactEmail: "support@quickdropsindia.com",
+  contactEmail: "azantoofficial@gmail.com",
   contactPhone: "+91 99999 88888",
   categories: [
     {
@@ -56,7 +56,7 @@ const DEFAULT_HELP_CONTENT = {
         },
         {
           question: "What should I do if I leave an item in a Azanto ride?",
-          answer: "Please contact our support team immediately at support@quickdropsindia.com or call our hotline. Provide your ride ID, time of travel, and driver details so we can assist you in retrieving your lost item."
+          answer: "Please contact our support team immediately at azantoofficial@gmail.com or call our hotline. Provide your ride ID, time of travel, and driver details so we can assist you in retrieving your lost item."
         }
       ]
     },
